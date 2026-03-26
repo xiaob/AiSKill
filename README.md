@@ -1,9 +1,2 @@
 # AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
-# AiSKill
+这是一个企业级全栈项目生成器 Skill 指令。赋予 Agent 严密的逻辑和“工程直觉”，实现从零开始高标准、分阶段构建生产就绪的企业级项目
